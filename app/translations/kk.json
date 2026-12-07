@@ -1,1 +1,18 @@
-{}
+{
+  "Login.invalidEmail": "Электрондық пошта қате",
+  "Login.invalidUrl": "URL мекенжайы қате",
+  "tags.work": "жұмыс",
+  "tags.work accident": "өндірістегі жазатайым оқиға",
+  "tags.work machine": "жұмыс машинасы",
+  "tags.workplace": "жұмыс орны",
+  "tags.workwear": "жұмыс киімі",
+  "tags.zarzuela": "сарсуэла",
+  "user.signin": "Пайдаланушы",
+  "userMenu.register": "Тіркелу",
+  "userMenu.signin": "Кіру",
+  "userMenu.signout": "Шығу",
+  "userMenu.stopTranslateArasaac": "ARASAAC-ты аударуды тоқтату",
+  "userMenu.translateArasaac": "ARASAAC-ты аудару",
+  "userMenu.userMaterial": "Менің материалым",
+  "userMenu.userProfile": "Менің профилім"
+}
