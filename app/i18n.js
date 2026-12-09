@@ -44,6 +44,7 @@ import tr from 'react-intl/locale-data/tr'
 import sv from 'react-intl/locale-data/sv'
 import is from 'react-intl/locale-data/is'
 import hi from 'react-intl/locale-data/hi'
+import kk from 'react-intl/locale-data/kk'
 
 import { DEFAULT_LOCALE, appLocales } from './containers/App/constants'
 import enTranslationMessages from './translations/en.json'
@@ -87,6 +88,7 @@ import trTranslationMessages from './translations/tr.json'
 import svTranslationMessages from './translations/sv.json'
 import isTranslationMessages from './translations/is.json'
 import hiTranslationMessages from './translations/hi.json'
+import kkTranslationMessages from './translations/kk.json'
 
 addLocaleData([
   ...en,
@@ -128,6 +130,7 @@ addLocaleData([
   ...sv,
   ...is,
   ...hi,
+  ...kk,
 ])
 
 export const formatTranslationMessages = (locale, messages) => {
@@ -187,4 +190,5 @@ export const translationMessages = {
   sv: formatTranslationMessages('sv', svTranslationMessages),
   is: formatTranslationMessages('is', isTranslationMessages),
   hi: formatTranslationMessages('hi', hiTranslationMessages),
+  kk: formatTranslationMessages('kk', kkTranslationMessages),
 }

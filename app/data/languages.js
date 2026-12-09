@@ -253,6 +253,12 @@ const languages = [
     translated: false,
     needTranslators: false,
   },
+  {
+    code: 'kk',
+    text: 'Қазақша',
+    translated: false,
+    needTranslators: true,
+  },
   // KO
   // DEC: web 96%, admin 70%, pictos 0%
   // JAN'23: web 99%, admin 70%, pictos 78%

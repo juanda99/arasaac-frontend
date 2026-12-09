@@ -218,6 +218,11 @@ export default defineMessages({
     description: 'Select language',
     defaultMessage: 'Hindi',
   },
+  kk: {
+    id: 'app.components.LanguageSelector.kk',
+    description: 'Select language',
+    defaultMessage: 'Kazakh',
+  },
   translateOnline: {
     id: 'app.components.LanguageSelector.translateOnline',
     description: 'Select language',
